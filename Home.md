@@ -61,8 +61,6 @@ Para el texto en los elementos label se deberá utilizar la tipografía Century 
 
 Todas las ventanas deberán tener una dimensión de 1280x685px. Con excepción de las ventanas emergentes.
 
-Todas las ventanas deberán tener una dimensión de px. Con excepción de las ventanas emergentes.
-
 Los botones deberán tener un tamaño 120x30px y deberán tener un color background #e7a46c. Con excepción de los botones que su contenido exceda las dimensiones.
 
 
